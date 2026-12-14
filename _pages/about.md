@@ -22,12 +22,21 @@ CCF-A, JCR Q1
 _IEEE Transactions on Cloud Computing_, Volume: 11, Issue: 3, 01 July-Sept. 2023 \
 JCR Q1
 
+* ___Generative Artificial Intelligence: Applications and Practice___ (in Chinese) \
+Yujia Qiu, Zonghui Li, and Xiaohang Chen (Eds.) \
+_Huazhong University of Science and Technology Press_, July 2026 \
+ISBN 978-7-5772-3133-4
+
+* ___Performance Optimization Strategies in Distributed Key-Value Stores___ \
+_Computer Science Review_, accepted
+
 * ___Proactive Congestion Control for High SSD Performance___ \
 Under Review
 
 
 Awards
 ======
+* 2026: Hunan Provincial Outstanding Thesis Award
 * 2024: Outstanding Graduate of Central South University
 * 2023: National Scholarship 
 * 2021: Outstanding Graduate of Guangdong University of Technology
