@@ -28,10 +28,16 @@ _Huazhong University of Science and Technology Press_, July 2026 \
 ISBN 978-7-5772-3133-4
 
 * ___Performance Optimization Strategies in Distributed Key-Value Stores___ \
-_Computer Science Review_, accepted
+_Computer Science Review_, accepted \
+JCR Q1
 
 * ___Proactive Congestion Control for High SSD Performance___ \
-Under Review
+_Future Generation Computer Systems_, accepted \
+JCR Q1
+
+* ___When Reads Spend the Write Budget: Scheduling I/O on Shared SSDs with CARDS___ \
+_IEEE Transactions on Services Computing_, under review \
+JCR Q1
 
 
 Awards
