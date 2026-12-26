@@ -15,12 +15,12 @@ Selected Publications
 ======
 * ___Accelerate Information Dissemination for Replica Selection in Distributed Key-Value Store Systems___ \
 _IEEE Transactions on Parallel and Distributed Systems_, Volume: 34, Issue: 1, 01 January 2023 \
-CCF-A, JCR Q1
+CCF-A, SCI, JCR Q1
 
 
 * ___Adaptive Multiget Scheduling algorithm for Distributed Key-Value Stores___ \
 _IEEE Transactions on Cloud Computing_, Volume: 11, Issue: 3, 01 July-Sept. 2023 \
-JCR Q1
+SCI, JCR Q1
 
 * ___Generative Artificial Intelligence: Applications and Practice___ (in Chinese) \
 Yujia Qiu, Zonghui Li, and Xiaohang Chen (Eds.) \
@@ -29,15 +29,15 @@ ISBN 978-7-5772-3133-4
 
 * ___Performance Optimization Strategies in Distributed Key-Value Stores___ \
 _Computer Science Review_, accepted \
-JCR Q1
+SCI, JCR Q1, First Author
 
 * ___Proactive Congestion Control for High SSD Performance___ \
 _Future Generation Computer Systems_, accepted \
-JCR Q1
+SCI, JCR Q1
 
 * ___When Reads Spend the Write Budget: Scheduling I/O on Shared SSDs with CARDS___ \
-_IEEE Transactions on Services Computing_, under review \
-JCR Q1
+_IEEE Transactions on Services Computing_ (SCI, JCR Q1), under review \
+First Author
 
 
 Awards
