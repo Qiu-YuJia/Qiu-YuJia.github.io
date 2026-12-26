@@ -36,8 +36,8 @@ _Future Generation Computer Systems_, accepted \
 SCI, JCR Q1, First Author
 
 * ___When Reads Spend the Write Budget: Scheduling I/O on Shared SSDs with CARDS___ \
-_IEEE Transactions on Services Computing_ (SCI, JCR Q1), under review \
-First Author
+_IEEE Transactions on Services Computing_, under review \
+SCI, JCR Q1, First Author
 
 
 Awards
